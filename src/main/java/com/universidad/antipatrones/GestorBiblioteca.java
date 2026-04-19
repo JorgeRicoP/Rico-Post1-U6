@@ -17,7 +17,7 @@ Respuesta: Esta clase tiene 4 razones distintas para cambiar, lo que viola el Pr
 
  4. Generación de reportes: Cambiaría si se requiere modificar el formato o contenido de los reportes del sistema.
 
-*/
+ */
 
 // GOD OBJECT — clase que concentra todas las responsabilidades del sistema
 public class GestorBiblioteca {
